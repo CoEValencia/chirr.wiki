@@ -1,4 +1,5 @@
 # Chirr  
+![](images/cricket.png)
 ## Functional & technical specification 
 
 _revision 1.1_
@@ -8,11 +9,12 @@ Chirr is a chat based collaboration tool. The functionality of the chat interfac
 In this functional definition we will describe the application from the point of view of the user Angelina. 
 
 ### User login or register 
+![](images/login.png)
 
 Angelina has never used the application before. When she enters the application for the first time, of course she cannot login so she must register a user account
 
 ### Basic registration 
-
+![](images/register.png)
 
 For basic user registration Angelina needs to enter a "nick"  (user name), a photo and her email address and a password. She will receive a confirmation email which contains a link which will lead her directly to a simplified login screen without the register option (not shown) and the pre-filled user name. Angelina only has to confirm her password and after successful login she enters her  "home" screen. 
 
