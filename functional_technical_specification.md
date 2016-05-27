@@ -19,7 +19,7 @@ Angelina has never used the application before. When she enters the application 
 For basic user registration Angelina needs to enter a "nick"  (user name), a photo and her email address and a password. She will receive a confirmation email which contains a link which will lead her directly to a simplified login screen without the register option (not shown) and the pre-filled user name. Angelina only has to confirm her password and after successful login she enters her  "home" screen. 
 
 ### The home screen
-
+![](images/home.png)
 
 When Angelina enters the application for the first time she can see her "home screen". The screen contains a search bar which allows Angelina to search for "streams" and content in all public Streams.
 
@@ -36,12 +36,12 @@ Angelina can access her configuration settings by clicking on the "gear" on the 
 ### Stream creation
 
 Angelina can also create new streams herself by clicking on the button "create & open stream".
-
+![](images/register.png)
 
 After creation she will become owner of that stream. A stream is by default always "public" but can optionally be made into a "private" stream. Angelina can grant access to other users in case of a private stream.
 
 ### The stream chat screen
-
+![](images/chat.png)
 
 Once Angelina has entered a stream she can see the stream chat screen which consist of two columns. On the left she can see a "chat flow" column and on the right the "chat" column. The width of both columns can be changed by dragging the separation bar between the two columns. The chat flow column can be hidden or shown by clicking on the typical "double arrow" hide and show buttons.
 
