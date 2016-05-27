@@ -23,7 +23,7 @@ For basic user registration Angelina needs to enter a "nick"  (user name), a pho
 
 When Angelina enters the application for the first time she can see her "home screen". The screen contains a search bar which allows Angelina to search for "streams" and content in all public Streams.
 
-Definition: a "stream" is a grouping of related topics or "flows". A "flow" contains the chat-based communication between participants. Each stream includes a default flow. 
+`Definition: a "stream" is a grouping of related topics or "flows". A "flow" contains the chat-based communication between participants. Each stream includes a default flow. `
 
 Search results will be displayed under the search bar in the center of the screen. Angelina can freely enter any stream and flow or download any file to which she has access. 
 
@@ -47,7 +47,7 @@ Once Angelina has entered a stream she can see the stream chat screen which cons
 
 The chat flows serve as a kind of sub-streams which allow particular topics to be discussed in isolation.
 
-Definition: in the flow column on top there is always a "main" or default flow. When entering a stream this is the flow which will be shown.  Under the main flow the remainder of the flows are stacked, ordered top-down- with the most recently active on top. Flows are pushed down in the stack when older. Flows can be created and renamed by any user. A flow can never be closed or deleted but they are hidden when not active for n days. Flows may display the number of unread messages (alternatively; new messages from certain time) after the flow name.
+`Definition: in the flow column on top there is always a "main" or default flow. When entering a stream this is the flow which will be shown.  Under the main flow the remainder of the flows are stacked, ordered top-down- with the most recently active on top. Flows are pushed down in the stack when older. Flows can be created and renamed by any user. A flow can never be closed or deleted but they are hidden when not active for n days. Flows may display the number of unread messages (alternatively; new messages from certain time) after the flow name.`
 
 Angelina can see the most recent chats in the chat column when she enters the stream screen. The chat column will show the chats in the "main" flow.  The chats are displayed sequentially with the most recent down. Text by Angelina will appear in the same column as the chats of the other users. The chat history must be scrollable upward like in Whatsapp. "Events" like flow and stream name changes need to be broadcasts in the relevant flow in case of the former and main flow in case of the latter. These events appear like chat entries and should be researchable. 
 
@@ -129,47 +129,47 @@ Note that complex types are defined as Tagged Unions for documentation´s sake h
 
 Note that the use of web socket implies a message driven protocol rather than a "procedure based" protocol. So "IN" represents "incoming messages" and "OUT" represents "outgoing messages", respectively.
 
-connect(token) - OUT - connect with server sending token obtained with ReST login
+`connect(token) - OUT - connect with server sending token obtained with ReST login`
 
-disconnect() - OUT - explicit termination of connection. Equivalent to logout
+`disconnect() - OUT - explicit termination of connection. Equivalent to logout`
 
-send(flowId, text) - OUT - sending chat text to flow 
+`send(flowId, text) - OUT - sending chat text to flow `
 
-error - IN -  error event
+`error - IN -  error event`
 
-updateFlow - IN - (flowid, List (item) - reception of new items for a particular flow
+`updateFlow - IN - (flowid, List (item) - reception of new items for a particular flow`
 
-updateFlowList - IN - (streamId, List (item)  - reception of updates to flow list
+`updateFlowList - IN - (streamId, List (item)  - reception of updates to flow list`
 
 
 #### Services (ReST)
 
-login(userid, password) -> Either (Error, token)
+`login(userid, password) -> Either (Error, token)`
 
-register(username, registerData) -> Either (Error, OK)
+`register(username, registerData) -> Either (Error, OK)`
 
-getStreams() -> List (stream)  
+`getStreams() -> List (stream)  `
 
-searchStreams(searchTerm) -> List (result)
+`searchStreams(searchTerm) -> List (result)`
 
-selectStream(streamId) -> Either (Error , (stream , List (items)))  - get stream information with items from [default] flow OR Error
+`selectStream(streamId) -> Either (Error , (stream , List (items)))  - get stream information with items from [default] flow OR Error`
 
-getFlows(streamId) -> Either (Error, List (flow)) 
+`getFlows(streamId) -> Either (Error, List (flow)) `
 
-selectFlow(flowId) -> Either (Error,  (flow , List (item))) - get flow information with items or Error
+`selectFlow(flowId) -> Either (Error,  (flow , List (item))) - get flow information with items or Error`
 
-send(flowId , text) -> Either (Error, OK) -  sending chat text to flow
+`send(flowId , text) -> Either (Error, OK) -  sending chat text to flow`
 
-sendFile(flowId , file binary) -> Either (Error, OK)  - Not ReST. Represents HTTP  multipart/form-data POST
+`sendFile(flowId , file binary) -> Either (Error, OK)  - Not ReST. Represents HTTP  multipart/form-data POST`
 
-updateTopicFrom(flowId , lastItemid) -> List (item)
+`updateTopicFrom(flowId , lastItemid) -> List (item)`
 
-createStream(name) -> Either (Error, OK)
+`createStream(name) -> Either (Error, OK)`
 
-deleteStream(streamId) -> Either (Error, OK)
+`deleteStream(streamId) -> Either (Error, OK)`
 
-renameStream(streamId, newname) -> Either (Error, OK)
+`renameStream(streamId, newname) -> Either (Error, OK)`
 
-createFlow(streamId , name) -> Either (Error, OK)
+`createFlow(streamId , name) -> Either (Error, OK)`
 
-renameFlowc(flowId, newnname) -> Either (Error, OK)
+`renameFlowc(flowId, newnname) -> Either (Error, OK)`
