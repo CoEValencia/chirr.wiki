@@ -1,4 +1,5 @@
 # Chirr  
+![](images/cricket.png)
 ## Functional & technical specification 
 
 _revision 1.1_
